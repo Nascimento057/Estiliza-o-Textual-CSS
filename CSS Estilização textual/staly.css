@@ -1,0 +1,74 @@
+/* =========================================
+   1. Aspectos gerais
+   ========================================= */
+
+body {
+    /* 1.a. Tamanho fixo para a página */
+    width: 960px; /* Um valor padrão comum, pode ser 800px ou 1024px */
+    
+    /* Dica extra: O comando abaixo centraliza a página fixa na tela */
+    margin: 0 auto; 
+    
+    /* 1.b. Fonte sans-serif para a página inteira */
+    font-family: Verdana, Helvetica, "Trebuchet MS", "Open Sans", sans-serif;
+}
+
+p {
+    /* 1.c. Indentar parágrafos em 1em */
+    text-indent: 1em;
+}
+
+/* =========================================
+   2. Títulos
+   ========================================= */
+
+/* Agrupamos os seletores para aplicar o alinhamento a todos de uma vez */
+h1, h2, h3, h4, h5, h6 {
+    text-align: center; /* Opção pedida: center ou right */
+}
+
+h1 {
+    /* 2.a. Tamanho do h1 */
+    font-size: 1.8rem;
+}
+
+h2 {
+    /* 2.b. Tamanho do h2 */
+    font-size: 1.4rem;
+}
+
+h3 {
+    /* 2.c. Tamanho do h3 */
+    font-size: 1.2rem;
+}
+
+/* =========================================
+   3. Seções de Resumo e Principal
+   ========================================= */
+
+/* NOTA IMPORTANTE: No HTML do CSS Zen Garden padrão, as classes geralmente são:
+   - Resumo: class="summary"
+   - Principal: Pode ser class="intro", "main", ou "preamble".
+   Verifique no seu HTML se os nomes das classes correspondem aos abaixo.
+*/
+
+.summary {
+    /* 3.a. Alinhamento à direita ou centralizado */
+    text-align: right; 
+}
+
+/* Aqui estou assumindo que a seção principal tem a classe .main ou .intro. 
+   O seletor abaixo pega todos os 'p' DENTRO dessa classe. */
+.main p, .intro p, .preamble p {
+    /* 3.b. Espaçamento entre linhas de 1.5 */
+    line-height: 1.5;
+}
+
+/* =========================================
+   4. Abreviaturas
+   ========================================= */
+
+abbr {
+    /* 4. Customize para small-caps (pequenas maiúsculas) */
+    font-variant: small-caps;
+}
